@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saudi Arabia Path 🇸🇦 | Cheickna Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{--bg:#0f0a00;--surface:#1c1204;--border:#44300a;--text:#fef3c7;--muted:#d97706;--accent:#f59e0b;}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;}
+
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;background:rgba(15,10,0,0.95);position:sticky;top:0;z-index:100;border-bottom:1px solid var(--border);backdrop-filter:blur(10px);}
+.logo{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--accent);}
+.nav-links{display:flex;gap:20px;align-items:center;}
+.nav-links a{color:#a16207;text-decoration:none;font-size:0.9rem;transition:color 0.2s;}
+.nav-links a:hover{color:var(--text);}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;}
+.burger span{width:24px;height:2px;background:var(--text);transition:0.3s;display:block;}
+.burger.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
+.burger.active span:nth-child(2){opacity:0;}
+.burger.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px);}
+@media(max-width:768px){
+  .nav-links{display:none;position:absolute;top:65px;left:0;right:0;background:var(--bg);flex-direction:column;padding:20px 24px;border-bottom:1px solid var(--border);}
+  .nav-links.show{display:flex;}
+  .burger{display:flex;}
+}
+
+.hero{
+  background:linear-gradient(160deg,#1c0a00 0%,#78350f 60%,#0f0a00 100%);
+  padding:80px 24px 60px;
+  text-align:center;
+}
+.flag{font-size:4rem;margin-bottom:16px;}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3rem);margin-bottom:12px;color:#fef3c7;}
+.hero p{color:rgba(254,243,199,0.75);font-size:1.05rem;max-width:560px;margin:auto;}
+
+.content{max-width:860px;margin:auto;padding:60px 24px;}
+.section{margin-bottom:56px;}
+.section h2{font-family:'Playfair Display',serif;font-size:1.5rem;margin-bottom:24px;color:var(--accent);}
+
+.item-list{list-style:none;}
+.item-list li{
+  padding:16px 20px;
+  background:var(--surface);
+  border-left:3px solid var(--accent);
+  border-radius:0 10px 10px 0;
+  margin-bottom:10px;
+  font-size:0.95rem;
+  color:#fef3c7;
+}
+
+/* CV Card */
+.cv-card{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:14px;
+  overflow:hidden;
+  max-width:420px;
+  margin:0 auto 32px;
+}
+.cv-card img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+.cv-caption{
+  padding:16px 20px;
+  font-size:0.88rem;
+  color:#a16207;
+  text-align:center;
+}
+
+.highlight{
+  background:linear-gradient(135deg,#1c0a00,#451a03);
+  border:1px solid #92400e;
+  border-radius:14px;
+  padding:32px;
+  margin-top:40px;
+}
+.highlight h3{font-size:1.1rem;margin-bottom:10px;color:var(--accent);}
+.highlight p{color:rgba(254,243,199,0.8);font-size:0.95rem;}
+
+.nav-footer{display:flex;gap:12px;justify-content:center;margin-top:48px;flex-wrap:wrap;}
+.nav-footer a{padding:10px 24px;border-radius:24px;text-decoration:none;font-size:0.9rem;font-weight:600;}
+.btn-prev{background:#1d4ed8;color:white;}
+.btn-next{background:#166534;color:#d1fae5;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Cheickna</div>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">← Home</a>
+    <a href="canada.html">Canada 🇨🇦</a>
+    <a href="germany.html">Germany 🇩🇪</a>
+  </div>
+  <button class="burger" id="burger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="hero">
+  <div class="flag">🇸🇦</div>
+  <h1>Saudi Arabia Path</h1>
+  <p>Islamic Sciences · Qur'an Memorization · Arabic · Da'wah Digital</p>
+</div>
+
+<div class="content">
+
+  <div class="section">
+    <h2>Islamic Focus</h2>
+    <ul class="item-list">
+      <li>Qur'an memorization — targeting completion 2026 إن شاء الله</li>
+      <li>Arabic language studies — reading, writing, communication</li>
+      <li>Da'wah digital projects — Islamic audio library, online content</li>
+      <li>Islamic sciences — Fiqh, Hadith, Tafsir</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>CV — Arabic Version</h2>
+    <div class="cv-card">
+      <img src="image2.jpg" alt="Cheickna CV Arabic Version" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <div style="display:none;padding:40px;text-align:center;color:#a16207;">
+        📄 CV image not found.<br>Please add image2.jpg to the folder.
+      </div>
+      <div class="cv-caption">شيخنا دي شيخنا بيدي نيماغا — طالب بالعلوم الشرعية والتقنية</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Academic Goal</h2>
+    <ul class="item-list">
+      <li>Study Islamic sciences at a Saudi university</li>
+      <li>Combine Islamic knowledge with technology skills</li>
+      <li>Build digital Da'wah platforms serving Muslim communities in Africa</li>
+      <li>Contribute to Arabic-language tech education resources</li>
+    </ul>
+  </div>
+
+  <div class="highlight">
+    <h3>Why Saudi Arabia?</h3>
+    <p>Saudi Arabia is the heart of Islamic scholarship. Studying there would allow me to deepen my understanding of the Qur'an and Islamic sciences at the source, while developing Arabic fluency. Combined with my technical skills, I aim to build impactful digital Da'wah tools for French and Soninke-speaking Muslim communities.</p>
+  </div>
+
+  <div class="nav-footer">
+    <a href="canada.html" class="btn-prev">← Canada 🇨🇦</a>
+    <a href="germany.html" class="btn-next">Germany 🇩🇪 →</a>
+  </div>
+
+</div>
+
+<script>
+const burger=document.getElementById("burger");
+const navLinks=document.getElementById("navLinks");
+burger.addEventListener("click",()=>{navLinks.classList.toggle("show");burger.classList.toggle("active");});
+</script>
+</body>
+</html>

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cheickna Baidy Nimaga | Portfolio</title>
+<meta name="description" content="DevOps Jr & Web Developer from Mali. Scholarship candidate for Canada, Saudi Arabia, Germany.">
+<meta name="author" content="Cheickna Baidy Nimaga">
+<meta name="theme-color" content="#0f172a">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+:root{
+  --bg:#0f172a;
+  --surface:#1e293b;
+  --border:#334155;
+  --text:#f1f5f9;
+  --muted:#94a3b8;
+  --gold:#f59e0b;
+  --blue:#60a5fa;
+  --green:#34d399;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
+}
+
+/* NAV */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:16px 24px;
+  background:rgba(15,23,42,0.95);
+  position:sticky;
+  top:0;
+  z-index:100;
+  border-bottom:1px solid var(--border);
+  backdrop-filter:blur(10px);
+}
+
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:1.3rem;
+  color:var(--gold);
+  letter-spacing:0.02em;
+}
+
+.nav-links{display:flex;gap:24px;align-items:center;}
+.nav-links a{
+  color:var(--muted);
+  text-decoration:none;
+  font-size:0.9rem;
+  transition:color 0.2s;
+}
+.nav-links a:hover{color:var(--text);}
+
+.nav-paths{display:flex;gap:10px;}
+.nav-paths a{
+  padding:6px 14px;
+  border-radius:20px;
+  font-size:0.8rem;
+  text-decoration:none;
+  font-weight:600;
+  transition:opacity 0.2s;
+}
+.nav-paths a:hover{opacity:0.8;}
+.btn-canada{background:#1d4ed8;color:white;}
+.btn-saudi{background:#92400e;color:#fef3c7;}
+.btn-germany{background:#1a3a1a;color:var(--green);}
+
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;}
+.burger span{width:24px;height:2px;background:var(--text);transition:0.3s;display:block;}
+.burger.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
+.burger.active span:nth-child(2){opacity:0;}
+.burger.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px);}
+
+@media(max-width:768px){
+  .nav-links,.nav-paths{
+    display:none;
+    position:absolute;
+    top:65px;left:0;right:0;
+    background:#0f172a;
+    flex-direction:column;
+    padding:20px 24px;
+    border-bottom:1px solid var(--border);
+  }
+  .nav-links.show,.nav-paths.show{display:flex;}
+  .burger{display:flex;}
+  .nav-paths{top:auto;}
+}
+
+/* HERO */
+#hero{
+  padding:100px 24px 80px;
+  max-width:900px;
+  margin:auto;
+}
+
+.eyebrow{
+  font-size:0.8rem;
+  font-weight:600;
+  letter-spacing:0.15em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:16px;
+}
+
+#hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2.2rem,5vw,3.5rem);
+  line-height:1.2;
+  margin-bottom:20px;
+}
+
+#hero h1 span{color:var(--blue);}
+
+#hero p{
+  font-size:1.1rem;
+  color:var(--muted);
+  max-width:600px;
+  margin-bottom:32px;
+}
+
+.tags{display:flex;flex-wrap:wrap;gap:10px;}
+.tag{
+  padding:6px 16px;
+  border:1px solid var(--border);
+  border-radius:20px;
+  font-size:0.82rem;
+  color:var(--muted);
+}
+
+/* SECTIONS */
+section{
+  padding:64px 24px;
+  max-width:900px;
+  margin:auto;
+}
+
+section h2{
+  font-family:'Playfair Display',serif;
+  font-size:1.8rem;
+  margin-bottom:32px;
+  padding-bottom:12px;
+  border-bottom:1px solid var(--border);
+}
+
+/* CARDS */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;}
+
+.card{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:20px;
+  transition:border-color 0.2s;
+}
+.card:hover{border-color:var(--blue);}
+.card-icon{font-size:1.5rem;margin-bottom:8px;}
+.card h3{font-size:0.95rem;margin-bottom:4px;}
+.card p{font-size:0.82rem;color:var(--muted);}
+
+/* PATHS */
+.paths-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+.path-card{
+  border-radius:14px;
+  padding:28px;
+  text-decoration:none;
+  display:block;
+  transition:transform 0.2s,opacity 0.2s;
+  border:1px solid transparent;
+}
+.path-card:hover{transform:translateY(-4px);opacity:0.9;}
+.path-card.canada{background:linear-gradient(135deg,#1e3a8a,#1d4ed8);border-color:#3b82f6;}
+.path-card.saudi{background:linear-gradient(135deg,#451a03,#92400e);border-color:#f59e0b;}
+.path-card.germany{background:linear-gradient(135deg,#052e16,#166534);border-color:#34d399;}
+.path-card .flag{font-size:2rem;margin-bottom:12px;}
+.path-card h3{font-size:1.1rem;color:white;margin-bottom:6px;}
+.path-card p{font-size:0.85rem;color:rgba(255,255,255,0.7);}
+
+/* PROJECTS */
+.project{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:24px;
+  margin-bottom:16px;
+}
+.project h3{margin-bottom:6px;}
+.project p{color:var(--muted);font-size:0.9rem;}
+.project-tech{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;}
+.tech{
+  padding:3px 10px;
+  background:rgba(96,165,250,0.1);
+  border:1px solid rgba(96,165,250,0.3);
+  border-radius:10px;
+  font-size:0.75rem;
+  color:var(--blue);
+}
+
+/* CONTACT */
+#contact{
+  background:var(--surface);
+  border-radius:16px;
+  padding:40px;
+  max-width:900px;
+  margin:0 auto 64px;
+}
+#contact h2{border-bottom:1px solid var(--border);padding-bottom:12px;margin-bottom:28px;}
+
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;}
+.contact-item{display:flex;flex-direction:column;gap:4px;}
+.contact-item span{font-size:0.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;}
+.contact-item a,.contact-item strong{color:var(--text);text-decoration:none;font-size:0.95rem;}
+.contact-item a:hover{color:var(--blue);}
+
+footer{
+  text-align:center;
+  padding:24px;
+  color:var(--muted);
+  font-size:0.82rem;
+  border-top:1px solid var(--border);
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Cheickna</div>
+  <div class="nav-links" id="navLinks">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="nav-paths" id="navPaths">
+    <a href="canada.html" class="btn-canada">🇨🇦 Canada</a>
+    <a href="saudi.html" class="btn-saudi">🇸🇦 Saudi</a>
+    <a href="germany.html" class="btn-germany">🇩🇪 Germany</a>
+  </div>
+  <button class="burger" id="burger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<section id="hero">
+  <p class="eyebrow">Junior DevOps · Web Developer · Mali 🇲🇱</p>
+  <h1>Building Technology<br>with <span>Discipline</span> & Faith</h1>
+  <p>Self-taught developer from Bamako, maintaining production web apps, pursuing international scholarship opportunities.</p>
+  <div class="tags">
+    <span class="tag">Python · Flask</span>
+    <span class="tag">HTML · CSS · JS</span>
+    <span class="tag">Linux · Git</span>
+    <span class="tag">PostgreSQL</span>
+    <span class="tag">Qur'an Memorization</span>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p style="color:var(--muted);max-width:680px;">
+    I am Cheickna Baidy Nimaga, a self-taught junior DevOps developer from Bamako, Mali. 
+    Born April 4, 2001. I have been maintaining a production Flask web application for a 
+    drilling company client for over 6 months, managing deployment on Render, PostgreSQL on 
+    Neon.tech, and Google OAuth authentication. Currently applying for scholarships in 
+    Canada, Saudi Arabia (Islamic sciences), and Germany (DAAD).
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card"><div class="card-icon">🌐</div><h3>Web Development</h3><p>HTML, CSS, JavaScript, Flask</p></div>
+    <div class="card"><div class="card-icon">🐍</div><h3>Python</h3><p>Backend development, APIs</p></div>
+    <div class="card"><div class="card-icon">🐧</div><h3>Linux & Systems</h3><p>CMD, PowerShell, Bash</p></div>
+    <div class="card"><div class="card-icon">🔧</div><h3>DevOps</h3><p>Git, GitHub, Render, Neon.tech</p></div>
+    <div class="card"><div class="card-icon">🗄️</div><h3>Database</h3><p>PostgreSQL, SQL</p></div>
+    <div class="card"><div class="card-icon">🤖</div><h3>AI Tools</h3><p>Prompt Engineering</p></div>
+    <div class="card"><div class="card-icon">📱</div><h3>Mobile</h3><p>Android TWA, Bubblewrap</p></div>
+    <div class="card"><div class="card-icon">💼</div><h3>Office</h3><p>Microsoft Office Suite</p></div>
+  </div>
+</section>
+
+<section id="paths">
+  <h2>Scholarship Paths</h2>
+  <div class="paths-grid">
+    <a href="canada.html" class="path-card canada">
+      <div class="flag">🇨🇦</div>
+      <h3>Canada</h3>
+      <p>Computer Engineering · Web Development · Linux Systems</p>
+    </a>
+    <a href="saudi.html" class="path-card saudi">
+      <div class="flag">🇸🇦</div>
+      <h3>Saudi Arabia</h3>
+      <p>Islamic Sciences · Qur'an · Arabic · Da'wah Digital</p>
+    </a>
+    <a href="germany.html" class="path-card germany">
+      <div class="flag">🇩🇪</div>
+      <h3>Germany (DAAD)</h3>
+      <p>Academic Research · Structured Learning · Discipline</p>
+    </a>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="project">
+    <h3>Danaya Service Forage</h3>
+    <p>Production web application for a water drilling company in Mali. Full-stack Flask app with Google OAuth, PostgreSQL database, deployed on Render with Android TWA mobile app.</p>
+    <div class="project-tech">
+      <span class="tech">Flask</span><span class="tech">Python</span><span class="tech">PostgreSQL</span>
+      <span class="tech">Google OAuth</span><span class="tech">Render</span><span class="tech">Android TWA</span>
+    </div>
+  </div>
+  <div class="project">
+    <h3>Islamic Audio Library</h3>
+    <p>Digital library for Islamic audio content built with HTML, CSS and JavaScript.</p>
+    <div class="project-tech">
+      <span class="tech">HTML</span><span class="tech">CSS</span><span class="tech">JavaScript</span>
+    </div>
+  </div>
+  <div class="project">
+    <h3>Portfolio System</h3>
+    <p>Multi-page scholarship portfolio hosted on GitHub Pages, targeting Canada, Saudi Arabia, and Germany.</p>
+    <div class="project-tech">
+      <span class="tech">HTML</span><span class="tech">CSS</span><span class="tech">GitHub Pages</span>
+    </div>
+  </div>
+</section>
+
+<div id="contact">
+  <h2>Contact</h2>
+  <div class="contact-grid">
+    <div class="contact-item">
+      <span>Email</span>
+      <a href="mailto:cheiche68@gmail.com">cheiche68@gmail.com</a>
+    </div>
+    <div class="contact-item">
+      <span>Phone</span>
+      <strong>+223 64 08 92 19</strong>
+    </div>
+    <div class="contact-item">
+      <span>Location</span>
+      <strong>Bamako, Mali 🇲🇱</strong>
+    </div>
+    <div class="contact-item">
+      <span>GitHub</span>
+      <a href="https://github.com/223cheickna-sudo" target="_blank">223cheickna-sudo</a>
+    </div>
+    <div class="contact-item">
+      <span>LinkedIn</span>
+      <a href="https://linkedin.com/in/cheickna-baidy-nimaga-3573b4409" target="_blank">Cheickna Baidy Nimaga</a>
+    </div>
+    <div class="contact-item">
+      <span>Languages</span>
+      <strong>Arabic · French · English · Soninke</strong>
+    </div>
+  </div>
+</div>
+
+<footer>© 2026 Cheickna Baidy Nimaga · Bamako, Mali</footer>
+
+<script>
+const burger=document.getElementById("burger");
+const navLinks=document.getElementById("navLinks");
+const navPaths=document.getElementById("navPaths");
+
+burger.addEventListener("click",()=>{
+  navLinks.classList.toggle("show");
+  navPaths.classList.toggle("show");
+  burger.classList.toggle("active");
+});
+
+document.querySelectorAll(".nav-links a").forEach(a=>{
+  a.addEventListener("click",()=>{
+    navLinks.classList.remove("show");
+    navPaths.classList.remove("show");
+    burger.classList.remove("active");
+  });
+});
+</script>
+</body>
+</html>

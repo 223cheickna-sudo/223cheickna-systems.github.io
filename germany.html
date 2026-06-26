@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Germany Path 🇩🇪 | Cheickna Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{--bg:#020f06;--surface:#051a0a;--border:#14532d;--text:#d1fae5;--muted:#6ee7b7;--accent:#34d399;}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;}
+
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;background:rgba(2,15,6,0.95);position:sticky;top:0;z-index:100;border-bottom:1px solid var(--border);backdrop-filter:blur(10px);}
+.logo{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--accent);}
+.nav-links{display:flex;gap:20px;align-items:center;}
+.nav-links a{color:#4ade80;text-decoration:none;font-size:0.9rem;transition:color 0.2s;}
+.nav-links a:hover{color:var(--text);}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;}
+.burger span{width:24px;height:2px;background:var(--text);transition:0.3s;display:block;}
+.burger.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
+.burger.active span:nth-child(2){opacity:0;}
+.burger.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px);}
+@media(max-width:768px){
+  .nav-links{display:none;position:absolute;top:65px;left:0;right:0;background:var(--bg);flex-direction:column;padding:20px 24px;border-bottom:1px solid var(--border);}
+  .nav-links.show{display:flex;}
+  .burger{display:flex;}
+}
+
+.hero{
+  background:linear-gradient(160deg,#020f06 0%,#166534 60%,#020f06 100%);
+  padding:80px 24px 60px;
+  text-align:center;
+}
+.flag{font-size:4rem;margin-bottom:16px;}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3rem);margin-bottom:12px;color:#d1fae5;}
+.hero p{color:rgba(209,250,229,0.75);font-size:1.05rem;max-width:560px;margin:auto;}
+
+.content{max-width:860px;margin:auto;padding:60px 24px;}
+.section{margin-bottom:56px;}
+.section h2{font-family:'Playfair Display',serif;font-size:1.5rem;margin-bottom:24px;color:var(--accent);}
+
+.item-list{list-style:none;}
+.item-list li{
+  padding:16px 20px;
+  background:var(--surface);
+  border-left:3px solid var(--accent);
+  border-radius:0 10px 10px 0;
+  margin-bottom:10px;
+  font-size:0.95rem;
+  color:#d1fae5;
+}
+
+.highlight{
+  background:linear-gradient(135deg,#020f06,#052e16);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:32px;
+  margin-top:40px;
+}
+.highlight h3{font-size:1.1rem;margin-bottom:10px;color:var(--accent);}
+.highlight p{color:rgba(209,250,229,0.8);font-size:0.95rem;}
+
+.daad-badge{
+  display:inline-block;
+  background:#166534;
+  border:1px solid var(--accent);
+  border-radius:8px;
+  padding:8px 18px;
+  font-size:0.85rem;
+  color:var(--accent);
+  font-weight:600;
+  margin-bottom:24px;
+}
+
+.nav-footer{display:flex;gap:12px;justify-content:center;margin-top:48px;flex-wrap:wrap;}
+.nav-footer a{padding:10px 24px;border-radius:24px;text-decoration:none;font-size:0.9rem;font-weight:600;}
+.btn-prev{background:#92400e;color:#fef3c7;}
+.btn-home{background:var(--surface);color:var(--text);border:1px solid var(--border);}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Cheickna</div>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">← Home</a>
+    <a href="canada.html">Canada 🇨🇦</a>
+    <a href="saudi.html">Saudi 🇸🇦</a>
+  </div>
+  <button class="burger" id="burger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="hero">
+  <div class="flag">🇩🇪</div>
+  <h1>Germany Path</h1>
+  <p>DAAD Scholarship · Academic Research · Structured Learning</p>
+</div>
+
+<div class="content">
+
+  <div class="section">
+    <div class="daad-badge">🎓 DAAD Scholarship Candidate</div>
+    <h2>Academic Focus</h2>
+    <ul class="item-list">
+      <li>Structured academic learning and research methodology</li>
+      <li>Computer Science — algorithms, systems, software engineering</li>
+      <li>Discipline, consistency, and long-term academic development</li>
+      <li>German language — beginner, committed to learning</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Why I Qualify</h2>
+    <ul class="item-list">
+      <li>Self-taught developer with 6+ months real production experience</li>
+      <li>Managed complex technical migrations independently</li>
+      <li>Multilingual: Arabic, French, English, Soninke</li>
+      <li>Demonstrated discipline: studying, working, and memorizing Qur'an simultaneously</li>
+      <li>TOEFL certified — English proficiency confirmed</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Academic Goal</h2>
+    <ul class="item-list">
+      <li>Pursue a Master's or Bachelor's in Computer Science at a German university</li>
+      <li>Conduct research on technology for developing nations</li>
+      <li>Build bridges between African tech communities and European academia</li>
+    </ul>
+  </div>
+
+  <div class="highlight">
+    <h3>Why Germany?</h3>
+    <p>Germany's DAAD scholarship program is one of the most prestigious in the world. German universities offer world-class engineering and computer science programs, often tuition-free. The structured academic environment matches my disciplined approach to learning. I aim to use this opportunity to build deep technical expertise and return to contribute to Mali's growing tech ecosystem.</p>
+  </div>
+
+  <div class="nav-footer">
+    <a href="saudi.html" class="btn-prev">← Saudi Arabia 🇸🇦</a>
+    <a href="index.html" class="btn-home">Back to Home</a>
+  </div>
+
+</div>
+
+<script>
+const burger=document.getElementById("burger");
+const navLinks=document.getElementById("navLinks");
+burger.addEventListener("click",()=>{navLinks.classList.toggle("show");burger.classList.toggle("active");});
+</script>
+</body>
+</html>
